@@ -1,0 +1,17 @@
+# ビルドディレクトリ
+build/
+bin/
+obj/
+
+#Visual Studio関連
+.vs/
+out/
+*.user
+*.sln
+*.vcxproj
+
+#LSP関連
+.cache/
+
+#実行ファイル
+*.exe
